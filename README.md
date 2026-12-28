@@ -1,4 +1,4 @@
-# learn-tcp
+# from-fork-to-epoll
 
 A hands-on study of TCP server concurrency in C++ on Linux. The project implements three server architectures, exercises them with concurrent clients, and compares their process, thread, and memory costs.
 
@@ -71,7 +71,7 @@ The server uses non-blocking client sockets and `epoll_wait()` to process socket
 ## Repository layout
 
 ```text
-learn-tcp/
+from-fork-to-epoll/
 ├── 01-process-per-connection/
 │   ├── server.cpp
 │   ├── client.cpp
